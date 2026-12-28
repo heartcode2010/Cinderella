@@ -170,6 +170,25 @@ class RomanticPianoEngine {
     this.masterGain.gain.linearRampToValueAtTime(target, now + duration);
   }
 
+  public playChime(type: 'clue' | 'unlock' = 'clue') {
+    if (this.isMuted) return;
+    try {
+      this.ensureContext();
+      if (!this.ctx || !this.dryGain || !this.reverbNode) return;
+      const notes =
+        type === 'unlock'
+          ? [523.25, 659.25, 783.99, 1046.5]
+          : [587.33, 739.99, 880.0];
+      notes.forEach((freq, i) => {
+        window.setTimeout(() => {
+          this.playPianoNote(freq, type === 'unlock' ? 2.6 : 1.5, type === 'unlock' ? 0.11 : 0.08, false);
+        }, i * (type === 'unlock' ? 140 : 95));
+      });
+    } catch {
+      // Gracefully ignore audio errors if blocked before gesture
+    }
+  }
+
   public getPlayingState() {
     return this.isPlaying;
   }

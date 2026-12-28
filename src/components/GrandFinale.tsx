@@ -79,7 +79,7 @@ export const GrandFinale: React.FC<GrandFinaleProps> = ({ onReplayInvitation }) 
               className="inline-flex items-center gap-2 rounded-full border border-[#C7A46A]/60 px-6 py-2.5 text-sm font-medium text-[#FFE9C2] transition-colors hover:bg-[#C7A46A] hover:text-[#1F0911] cursor-pointer"
             >
               <RotateCcw className="h-4 w-4" />
-              <span>Replay the Invitation</span>
+              <span>Replay the Mystery</span>
             </button>
           </div>
         </motion.div>
