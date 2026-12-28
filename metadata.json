@@ -1,0 +1,6 @@
+{
+  "name": "Unique — The Cinderella Experience",
+  "description": "A personal birthday gift created for Unique Okewoye — my Cinderella — written with affection from Your Prince Charming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
